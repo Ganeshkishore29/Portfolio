@@ -65,18 +65,7 @@ const Hero = () => {
         "
       >
         {/* Tagline */}
-        <p
-          className="
-            text-base sm:text-lg md:text-2xl
-            opacity-90
-            mb-4 md:mb-6
-            tracking-wide
-            max-w-md
-          "
-        >
-          Designing systems. Building products. Solving real problems.
-        </p>
-
+       
         {/* Name */}
         <h1
           className="
